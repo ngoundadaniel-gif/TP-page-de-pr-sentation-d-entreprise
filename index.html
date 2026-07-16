@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Daniel Shop Bio - Accueil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <img src="daniel logo.png" alt="Daniel Shop Bio" class="logo">
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#hero">Accueil</a></li>
+          <li><a href="#team">Notre Équipe</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section id="hero" class="hero">
+      <h1>Bienvenue chez Daniel Shop Bio</h1>
+      <p>L'excellence du naturel pour votre quotidien.</p>
+    </section>
+
+    <section id="team" aria-labelledby="team-title">
+      <h2 id="team-title">Notre Équipe</h2>
+      <ul class="team-list">
+        <li>
+          <figure>
+            <img src="daniel.JPG" alt="Daniel, Fondateur">
+            <figcaption>Daniel : Fondateur passionné par l'agriculture biologique.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="marie.jfif" alt="Marie, Responsable Qualité">
+            <figcaption>Marie : Experte en sélection de produits locaux.</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+    <section id="services" class="services" aria-label="Services">
+      <h2>Services</h2>
+      <div class="grid-container">
+        <article class="card">
+          <h3>Produits Bio</h3>
+          <p>Large choix de produits certifiés biologiques.</p>
+        </article>
+        <article class="card">
+          <h3>Livraison Locale</h3>
+          <p>Livraison rapide et écologique dans votre région.</p>
+        </article>
+        <article class="card">
+          <h3>Conseils</h3>
+          <p>Conseils personnalisés pour une consommation responsable.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <form action="traitement.php" method="POST">
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" required>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Daniel Shop Bio — Tous droits réservés.</p>
+    </footer>
+
+  </main>
+</body>
+</html>
